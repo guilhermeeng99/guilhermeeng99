@@ -3,23 +3,33 @@
 
 Hey! I'm Guilherme 👋
 
-Senior Flutter Engineer with 7+ years of experience building and scaling high-performance mobile applications and games from concept to live operations.
+Senior Flutter Engineer with 8+ years of experience building and scaling high-performance mobile applications and games from concept to live operations.
 
 I turn ideas into high-performance mobile products — from architecture and clean code to monetization systems, live operations, and global publishing.
 
-Currently building and scaling mobile products with Flutter + Firebase 🚀
+Currently a Full-Stack Engineer at **66degrees**, working on a US entertainment company's Flutter app 🚀
 
 <img src="assets/line.svg" width="100%" height="1px" />
 
 <!-- About Me -->
 ### **About me**
 
-- 📱 7+ years building mobile apps & games
+- 📱 8+ years building mobile apps & games
 - 🌍 Products reaching **12M+ downloads worldwide**
 - 🏆 Google Play Indie Games Accelerator 2024 — Winner
 - 🏆 Google Play Indie Games Fund 2023 — Winner
 - 🏆 Google Play Best of 2021 — Nominee
-- 📍 Brazil — Open to Remote (USD / EUR)
+- 📍 Bahia, Brazil — Open to Remote (USD / EUR)
+
+<img src="assets/line.svg" width="100%" height="1px" />
+
+<!-- Current Role -->
+### **Now: Full-Stack Engineer @ 66degrees**
+
+- Shipping features end to end on a US entertainment company's Flutter app (BLoC, Freezed, GraphQL, REST)
+- Cut map image downloads by **62%** and on-device map storage by **65%**, and lowered peak memory by **23%**
+- Fixed a map memory leak: memory now stays flat instead of growing about 290 MB per floor switch
+- Made the Quests tab load **2x faster** (7.6 s to 3.4 s) and cut app image downloads by about **89%**
 
 <img src="assets/line.svg" width="100%" height="1px" />
 

@@ -18,7 +18,7 @@ Currently a Full-Stack Engineer at **66degrees**, working on a US entertainment 
 - 🌍 Products reaching **12M+ downloads worldwide**
 - 🏆 Google Play Indie Games Accelerator 2024 — Winner
 - 🏆 Google Play Indie Games Fund 2023 — Winner
-- 🏆 Google Play Best of 2021 — Nominee
+- 🏆 Google Play Best of 2021 — Winner
 - 📍 Bahia, Brazil — Open to Remote (USD / EUR)
 
 <img src="assets/line.svg" width="100%" height="1px" />
@@ -62,7 +62,7 @@ Currently a Full-Stack Engineer at **66degrees**, working on a US entertainment 
 ### 🐰 Rabit — Gamified Habit Tracker
 
 <a href="https://appmagic.rocks/google-play/rabit/com.blu.rabito" target="_blank">🔗 View on AppMagic</a> ·
-🏆 <a href="https://blog.google/products-and-platforms/platforms/google-play/google-plays-best-of-2021/" target="_blank">Google Play Best of 2021 Nominee</a>
+🏆 <a href="https://blog.google/products-and-platforms/platforms/google-play/google-plays-best-of-2021/" target="_blank">Google Play Best of 2021 Winner</a>
 
 - **5M+ downloads**
 - Cloud sync, notifications, analytics

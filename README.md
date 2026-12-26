@@ -89,7 +89,6 @@ Currently a Full-Stack Engineer at **66degrees**, working on a US entertainment 
 
 ### 👽 Farm vs Aliens — Tower Defense
 
-<a href="https://play.google.com/store/apps/details?gl=US&hl=en-US&id=com.blu.farmvsaliens" target="_blank">🔗 View on Google Play</a> ·
 🏆 <a href="https://blog.google/products-and-platforms/platforms/google-play/10-studios-selected-for-google-plays-2023-indie-games-fund/" target="_blank">Google Play Indie Games Fund 2023 Winner</a>
 
 - Product direction & monetization strategy
